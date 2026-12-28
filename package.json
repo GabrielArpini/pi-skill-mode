@@ -1,0 +1,26 @@
+{
+  "name": "pi-skill-mode",
+  "version": "0.1.0",
+  "description": "Keep a skill active for a whole Pi session, with an optional default for new sessions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GabrielArpini/pi-skill-mode.git"
+  },
+  "keywords": [
+    "pi-package"
+  ],
+  "files": [
+    "extensions",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/skill-mode.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
